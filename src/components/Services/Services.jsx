@@ -31,7 +31,7 @@ function Services() {
 
                 <div className="service_card">
                     <div className="service_card_contents">
-                        <img className="service_logo" src="public/images/icons/service_logo4.svg" alt="" />
+                        <img className="service_logo" src="/images/icons/service_logo4.svg" alt="" />
                         <div className="Service_header">Best Offers</div>
                         <div className="service_text">We give best offers to our customers</div>
                         </div>

@@ -57,7 +57,7 @@ function Footer() {
 
                     <div className="footer_contact_details">
                         <div className="Contact_data">
-                            <img className="contact_logos" src="public/images/icons/footer_location.svg" alt="" />
+                            <img className="contact_logos" src="/images/icons/footer_location.svg" alt="" />
                             <div className="contact_text">Adress:<br></br>928, Iconic Shyamal, Shyamal Cross Road, Shyamal Ahmedabad - 380015</div>
                             {/* <div className="Contact_address_details"></div> */}
                         </div>
@@ -65,14 +65,14 @@ function Footer() {
 
                         {/* contact_mobile */}
                         <div className="Contact_data">
-                            <img className="contact_logos" src="public/images/icons/footer_call.svg" alt="" />
+                            <img className="contact_logos" src="/images/icons/footer_call.svg" alt="" />
                             <div className="contact_text">Mobile:<br></br>+91 97247 813373</div>
 
                         </div>
 
                         {/* contact_email */}
                         <div className="Contact_data">
-                            <img className="contact_logos" src="public/images/icons/footer_email.svg" alt="" />
+                            <img className="contact_logos" src="/images/icons/footer_email.svg" alt="" />
                             <div className="contact_text">Email:<br></br>info@mayurwebtech.com</div>
 
                         </div>
