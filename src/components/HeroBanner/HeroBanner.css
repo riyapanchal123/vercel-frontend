@@ -1,0 +1,65 @@
+
+
+.images{
+    width: 100%;
+}
+
+.banner_img{
+    background-color: white;
+}
+
+@media(min-width:1281px) and (max-width:1920px){
+    
+
+.images{
+    width: 100%;
+}
+
+.banner_img{
+    background-color: white;
+}
+}
+
+
+/* Desktop view */
+
+@media (min-width: 1025px) and (max-width: 1080px){
+    .images{
+    width: 100%;
+}
+
+.banner_img{
+    background-color: white;
+}
+
+}
+
+
+
+/* Teb view */
+
+@media (min-width: 768px) and (max-width:1024px) {
+    .images{
+    width: 100%;
+}
+
+.banner_img{
+    background-color: white;
+}
+
+}
+
+
+
+/* mobile view */
+
+@media (min-width: 320px) and (max-width:767px){
+    .images{
+    width: 100%;
+}
+
+.banner_img{
+    background-color: white;
+}
+
+}

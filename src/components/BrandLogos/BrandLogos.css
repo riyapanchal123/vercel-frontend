@@ -1,0 +1,261 @@
+
+.brand-section {
+    width: 100%;
+    height: 3.75vw;
+    overflow: hidden;
+    background: #fff;
+    padding: 2vw 0vw;
+}
+
+.brand-scroll {
+    width: 100%;
+    height: 3.75vw;
+    overflow: hidden;
+}
+
+.brand-track {
+    display: flex;
+    align-items: center;
+    gap: 5vw;
+    width: max-content;
+    height: 3.75vw;
+
+    /* Left side logo cut */
+    transform: translateX(-12px);
+}
+
+.brand-logo {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5vw;
+    font-size: 1.24rem;
+    color: #800008;
+    font-weight: 750;
+}
+
+.brand-logo img {
+    height: 2.6vw;
+    width: auto;
+    object-fit: contain;
+}
+
+
+
+
+@media(min-width:1281px) and (max-width:1920px){
+    
+.brand-section {
+    width: 100%;
+    height: 3.75vw;
+    overflow: hidden;
+    background: #fff;
+    padding: 2vw 0vw;
+}
+
+.brand-scroll {
+    width: 100%;
+    height: 3.75vw;
+    overflow: hidden;
+}
+
+.brand-track {
+    display: flex;
+    align-items: center;
+    gap: 5vw;
+    width: max-content;
+    height: 3.75vw;
+
+    /* Left side logo cut */
+    transform: translateX(-12px);
+}
+
+.brand-logo {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5vw;
+    font-size: 1.24rem;
+    color: #800008;
+    font-weight: 750;
+}
+
+.brand-logo img {
+    height: 2.6vw;
+    width: auto;
+    object-fit: contain;
+}
+
+}
+
+
+
+/* Desktop view */
+
+@media (min-width: 1025px) and (max-width: 1080px){
+    
+.brand-section {
+    width: 100%;
+    height: 3.75vw;
+    overflow: hidden;
+    background: #fff;
+    padding: 2vw 0vw;
+}
+
+.brand-scroll {
+    width: 100%;
+    height: 3.75vw;
+    overflow: hidden;
+}
+
+.brand-track {
+    display: flex;
+    align-items: center;
+    gap: 5vw;
+    width: max-content;
+    height: 3.75vw;
+
+    /* Left side logo cut */
+    transform: translateX(-12px);
+}
+
+.brand-logo {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6vw;
+    font-size: 1.01rem;
+    color: #800008;
+    font-weight: 750;
+}
+
+.brand-logo img {
+    height: 2.5vw;
+    width: auto;
+    object-fit: contain;
+}
+
+}
+
+
+
+
+/* Teb view */
+
+@media (min-width: 768px) and (max-width:1024px) {
+    
+.brand-section {
+    width: 100%;
+    height: 3.75vw;
+    overflow: hidden;
+    background: #fff;
+    padding: 2vw 0vw;
+}
+
+.brand-scroll {
+    width: 100%;
+    height: 3.75vw;
+    overflow: hidden;
+}
+
+.brand-track {
+    display: flex;
+    align-items: center;
+    gap: 4.4vw;
+    width: max-content;
+    height: 3.75vw;
+
+    /* Left side logo cut */
+    transform: translateX(-12px);
+}
+
+.brand-logo {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5vw;
+    font-size: 0.9rem;
+    color: #800008;
+    font-weight: 750;
+}
+
+.brand-logo img {
+    height: 2.6vw;
+    width: auto;
+    object-fit: contain;
+}
+
+}
+
+
+
+
+
+/* mobile view */
+
+
+
+@media (min-width: 320px) and (max-width: 767px) {
+
+    .brand-section {
+        width: 100%;
+        height: 16vw;
+        padding: 3vw 0;
+        overflow: hidden;
+        box-sizing: border-box;
+    }
+
+    .brand-scroll {
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+    }
+
+    .brand-track {
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        gap: 7vw;
+        width: max-content;
+        height: 100%;
+        transform: none;
+        animation: brandMove 18s linear infinite;
+    }
+
+    .brand-logo {
+        flex-shrink: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 1.5vw;
+        font-size: 0.8rem;
+        font-weight: 750;
+        white-space: nowrap;
+        color: #800008;
+    }
+
+    .brand-logo img {
+        height: 5vw;
+        width: auto;
+        max-width: 15vw;
+        object-fit: contain;
+    }
+
+    @keyframes brandMove {
+        from {
+            transform: translateX(0);
+        }
+
+        to {
+            transform: translateX(-50%);
+        }
+    }
+
+    .brand-scroll:hover .brand-track {
+        animation-play-state: paused;
+    }
+}

@@ -1,0 +1,260 @@
+.Services_sec{
+    padding: 4vw 2vw;
+    background-color: white;
+}
+
+.service_container{
+    display: flex;
+    justify-content: space-between;
+}
+
+.service_card{
+    height: 12.2vw;
+    width: 20vw;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.20);
+    /* align-content: center; */
+    text-align: center;
+    
+}
+
+.service_card_contents{
+    padding: 1.8vw 2.5vw;
+    text-align: center;
+    
+}
+
+.service_logo{
+    height: 3vw;
+    width: 3.5vw;
+}
+
+.Service_header{
+    font-size: 1rem;
+    color: black;
+    font-weight: 700;
+    font-family: Libre Baskerville;
+    line-height: 3vw;
+}
+
+.service_text{
+    font-size: 0.8rem;
+    font-family: Libre Baskerville;
+    color: black;
+    line-height: 1.2vw;
+    /* width: 14.5vw; */
+}
+
+
+
+@media(min-width:1281px) and (max-width:1920px){
+    .Services_sec{
+    padding: 4vw 2vw;
+    background-color: white;
+}
+
+.service_container{
+    display: flex;
+    justify-content: space-between;
+}
+
+.service_card{
+    height: 12.2vw;
+    width: 20vw;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.20);
+    /* align-content: center; */
+    text-align: center;
+    
+}
+
+.service_card_contents{
+    padding: 1.8vw 2.5vw;
+    text-align: center;
+    
+}
+
+.service_logo{
+    height: 3vw;
+    width: 3.5vw;
+}
+
+.Service_header{
+    font-size: 1rem;
+    color: black;
+    font-weight: 700;
+    font-family: Libre Baskerville;
+    line-height: 3vw;
+}
+
+.service_text{
+    font-size: 0.8rem;
+    font-family: Libre Baskerville;
+    color: black;
+    line-height: 1.2vw;
+    /* width: 14.5vw; */
+}
+}
+
+
+
+/* Desktop view */
+
+@media (min-width: 1025px) and (max-width: 1080px){
+    .Services_sec{
+    padding: 4vw 2vw;
+    background-color: white;
+}
+
+.service_container{
+    display: flex;
+    justify-content: space-between;
+}
+
+.service_card{
+    height: 12vw;
+    width: 19.5vw;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.20);
+    /* align-content: center; */
+    text-align: center;
+    
+}
+
+.service_card_contents{
+    padding: 1vw 2.5vw 1.8vw 2.5vw;
+    text-align: center;
+    
+}
+
+.service_logo{
+    height: 3vw;
+    width: 3.5vw;
+}
+
+.Service_header{
+    font-size: 0.9rem;
+    color: black;
+    font-weight: 700;
+    font-family: Libre Baskerville;
+    line-height: 3.2vw;
+}
+
+.service_text{
+    font-size: 0.68rem;
+    font-family: Libre Baskerville;
+    color: black;
+    line-height: 1.4vw;
+    /* width: 14.5vw; */
+}
+}
+
+
+
+
+/* Teb view */
+
+@media (min-width: 768px) and (max-width:1024px) {
+    .Services_sec{
+    padding: 4vw 2vw;
+    background-color: white;
+}
+
+.service_container{
+    display: flex;
+    justify-content: space-between;
+}
+
+.service_card{
+    height: 14vw;
+    width: 21vw;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.20);
+    /* align-content: center; */
+    text-align: center;
+    
+}
+
+.service_card_contents{
+    padding: 1.8vw 2.5vw;
+    text-align: center;
+    
+}
+
+.service_logo{
+    height: 3vw;
+    width: 3.5vw;
+}
+
+.Service_header{
+    font-size: 1rem;
+    color: black;
+    font-weight: 700;
+    font-family: Libre Baskerville;
+    line-height: 3.5vw;
+}
+
+.service_text{
+           font-size: 0.6rem;
+        font-family: Libre Baskerville;
+        color: black;
+        line-height: 1.4vw;
+    /* width: 14.5vw; */
+}
+}
+
+
+
+
+/* mobile view */
+
+@media (min-width: 320px) and (max-width:767px){
+    .Services_sec{
+    padding: 6vw 6vw;
+    background-color: white;
+}
+
+.service_container{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    justify-content:center;
+    gap: 6vw;
+}
+
+.service_card{
+        height: 28vw;
+        width: 41vw;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.20);
+    /* align-content: center; */
+    text-align: center;
+    
+}
+
+.service_card_contents{
+    padding: 2.8vw 2.5vw;
+    text-align: center;
+    
+}
+
+.service_logo{
+    height: 8vw;
+    width: 8vw;
+}
+
+.Service_header{
+    font-size: 0.8rem;
+    color: black;
+    font-weight: 700;
+    font-family: Libre Baskerville;
+    line-height: 6vw;
+}
+
+.service_text{
+    font-size: 0.6rem;
+    font-family: Libre Baskerville;
+    color: black;
+    line-height: 3vw;
+    /* width: 14.5vw; */
+}
+}

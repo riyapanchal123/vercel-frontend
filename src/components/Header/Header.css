@@ -1,0 +1,439 @@
+.header {
+  width: 100%;
+  background: #fff;
+}
+
+.header-container {
+  width: 90%;
+  max-width: 112.5vw;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 0;
+}
+
+.logo img {
+  width: 11.719vw;
+  height: auto;
+}
+
+.nav-menu {
+  display: flex;
+  align-items: start;
+  gap: 2.4vw;
+}
+
+.nav-menu a {
+  text-decoration: none;
+  color: #000;
+  font-family: Abhaya Libre;
+}
+
+.header-icons {
+  display: flex;
+  align-items: center;
+  gap: 2vw;
+}
+
+.header-icons img {
+    width: 1.8vw;
+    height: 2vw;
+  object-fit: contain;
+
+}
+
+.account{
+  display: flex;
+  gap: 0.8vw;
+}
+
+
+
+.account_name{
+  color: gray;
+  font-family: Abhaya Libre;
+  font-size: 0.8rem;
+}
+
+.div_menu{
+  text-align: center;
+}
+
+.icons{
+  display: flex;
+  align-items: center;
+  margin-top: -0.4vw;
+}
+
+.line{
+  height: 0.18vw;
+  width: 1.8vw;
+  background-color: #000;
+}
+
+.arrow{
+  height: 1.2vw;
+  width: 1.2vw;
+}
+
+
+
+@media(min-width:1281px) and (max-width:1920px){
+  .header {
+  width: 100%;
+  background: #fff;
+}
+
+.header-container {
+  width: 90%;
+  max-width: 112.5vw;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 0;
+}
+
+.logo img {
+  width: 11.719vw;
+  height: auto;
+}
+
+.nav-menu {
+  display: flex;
+  align-items: start;
+  gap: 2.4vw;
+}
+
+.nav-menu a {
+  text-decoration: none;
+  color: #000;
+  font-family: Abhaya Libre;
+}
+
+.header-icons {
+  display: flex;
+  align-items: center;
+  gap: 2vw;
+}
+
+.header-icons img {
+    width: 1.8vw;
+    height: 2vw;
+  object-fit: contain;
+
+}
+
+.account{
+  display: flex;
+  gap: 0.8vw;
+}
+
+
+
+.account_name{
+  color: gray;
+  font-family: Abhaya Libre;
+  font-size: 0.8rem;
+}
+
+.div_menu{
+  text-align: center;
+}
+
+.icons{
+  display: flex;
+  align-items: center;
+  margin-top: -0.4vw;
+}
+
+.line{
+  height: 0.18vw;
+  width: 1.8vw;
+  background-color: #000;
+}
+
+
+.arrow{
+  height: 1.2vw;
+  width: 1.2vw;
+}
+}
+
+
+
+/* Desktop view */
+
+@media (min-width: 1025px) and (max-width: 1080px){
+  .header {
+  width: 100%;
+  background: #fff;
+}
+
+.header-container {
+  width: 90%;
+  max-width: 112.5vw;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 0;
+}
+
+.logo img {
+  width: 11.719vw;
+  height: auto;
+}
+
+.nav-menu {
+  display: flex;
+  align-items: start;
+  gap: 2.4vw;
+}
+
+.nav-menu a {
+  text-decoration: none;
+  color: #000;
+  font-family: Abhaya Libre;
+}
+
+.header-icons {
+  display: flex;
+  align-items: center;
+  gap: 2vw;
+}
+
+.header-icons img {
+    width: 1.8vw;
+    height: 2vw;
+  object-fit: contain;
+
+}
+
+.account{
+  display: flex;
+  gap: 0.8vw;
+}
+
+
+
+.account_name{
+  color: gray;
+  font-family: Abhaya Libre;
+  font-size: 0.8rem;
+}
+
+.div_menu{
+  text-align: center;
+}
+
+.icons{
+  display: flex;
+  align-items: center;
+  margin-top: -0.4vw;
+}
+
+.starting_line{
+  height: 0.18vw;
+  width: 1.8vw;
+  background-color: #000;
+}
+
+.ending_line{
+  height: 0.18vw;
+  width: 1.8vw;
+  background-color: #000;
+}
+
+.arrow{
+  height: 1.2vw;
+  width: 1.2vw;
+}
+
+}
+
+
+
+
+/* Teb view */
+
+@media (min-width: 768px) and (max-width:1024px) {
+  .header {
+  width: 100%;
+  background: #fff;
+}
+
+.header-container {
+  width: 90%;
+  max-width: 112.5vw;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1vw 0vw 1vw 0vw;
+}
+
+.logo img {
+  width: 14vw;
+  height: auto;
+}
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 2.4vw;
+}
+
+.nav-menu a {
+  text-decoration: none;
+  color: #000;
+  font-size: 0.85rem;
+  font-family: Abhaya Libre;
+}
+
+.header-icons {
+  display: flex;
+  align-items: center;
+  gap: 1.2vw;
+}
+
+.header-icons img {
+    width: 1.8vw;
+    height: 2vw;
+  object-fit: contain;
+
+}
+
+.account{
+  display: flex;
+  gap: 0.9vw;
+          align-items: center;
+
+}
+
+
+
+.account_name{
+  color: gray;
+  font-family: Abhaya Libre;
+  font-size: 0.8rem;
+}
+
+.div_menu{
+  text-align: center;
+}
+
+.icons{
+  display: flex;
+  align-items: center;
+  margin-top: -0.4vw;
+}
+
+.line{
+  height: 0.18vw;
+  width: 2vw;
+  background-color: #000;
+}
+
+
+
+.arrow{
+  height: 1.2vw;
+  width: 1.2vw;
+}
+
+}
+
+
+
+
+/* mobile view */
+
+@media (min-width: 320px) and (max-width:767px){
+  .header {
+  width: 100%;
+  background: #fff;
+}
+
+.header-container {
+  width: 90%;
+  max-width: 112.5vw;
+  margin: auto;
+  display: block;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6vw 0vw 10vw 0vw;
+}
+
+.logo img {
+  width: 150px;
+  height: auto;
+  margin: 0vw 0vw 4vw 0vw;
+}
+
+.nav-menu {
+  display: grid;
+  align-items: start;
+  gap: 3vw;
+  margin-bottom: 6vw;
+}
+
+.nav-menu a {
+  text-decoration: none;
+  color: #000;
+  font-family: Abhaya Libre;
+}
+
+.header-icons {
+          display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6vw;
+        /* margin: 2vw 0vw; */
+}
+
+.header-icons img {
+    width: 6vw;
+    height: 8vw;
+  object-fit: contain;
+
+}
+
+.account{
+  display: flex;
+  gap: 0.8vw;
+}
+
+
+
+.account_name{
+  color: gray;
+  font-family: Abhaya Libre;
+  font-size: 0.8rem;
+}
+
+.div_menu{
+  text-align: center;
+}
+
+.icons{
+  display: flex;
+  /* align-items: center; */
+  margin-top: -1vw;
+    justify-content: center;
+}
+
+.line{
+  height: 0.4vw;
+  width: 6vw;
+  background-color: #000;
+}
+
+
+.arrow{
+  height: 4vw;
+  width: 4vw;
+}
+
+}

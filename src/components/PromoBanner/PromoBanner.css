@@ -1,0 +1,71 @@
+.PromoBanner_section{
+    padding: 2vw 0vw;
+    background-color: white;
+}
+
+.PromoBanner_img{
+    height: 39vw;
+    width: 100%;
+}
+
+
+@media(min-width:1281px) and (max-width:1920px){
+    .PromoBanner_section{
+    padding: 2vw 0vw;
+    background-color: white;
+}
+
+.PromoBanner_img{
+    height: 39vw;
+    width: 100%;
+}
+
+}
+
+
+/* Desktop view */
+
+@media (min-width: 1025px) and (max-width: 1080px){
+    .PromoBanner_section{
+    padding: 2vw 0vw;
+    background-color: white;
+}
+
+.PromoBanner_img{
+    height: 39vw;
+    width: 100%;
+}
+
+}
+
+
+
+/* Teb view */
+
+@media (min-width: 768px) and (max-width:1024px) {
+    .PromoBanner_section{
+    padding: 2vw 0vw;
+    background-color: white;
+}
+
+.PromoBanner_img{
+    height: 39vw;
+    width: 100%;
+}
+}
+
+
+
+/* mobile view */
+
+@media (min-width: 320px) and (max-width:767px){
+    .PromoBanner_section{
+    padding: 2vw 0vw;
+    background-color: white;
+}
+
+.PromoBanner_img{
+    height: 39vw;
+    width: 100%;
+}
+}

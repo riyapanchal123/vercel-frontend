@@ -1,0 +1,672 @@
+/* MAIN SECTION */
+
+.collections {
+    width: 100%;
+    padding: 30px 3%;
+    box-sizing: border-box;
+    background-color: #fff;
+}
+
+/* HEADER */
+
+.collection_header {
+    text-align: left;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #800000;
+    font-family: 'Abhaya Libre', serif;
+    margin-bottom: 30px;
+}
+
+.ulines {
+    display: flex;
+    margin-top: 1vw;
+    gap: 8px;
+}
+
+.uline1 {
+    height: 0.16vw;
+    width: 12.6vw;
+    background-color: #65000d;
+}
+
+.uline2 {
+    height: 0.16vw;
+    width: 4.6vw;
+    background-color: #65000d;
+}
+
+/* COLLECTION BOX */
+
+.collection-box {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2vw;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+/* COLLECTION CARD */
+
+.collection-card {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 0.92 / 1;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+/* IMAGE */
+
+.collection-card img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* CONTENT INSIDE IMAGE */
+
+.card_content {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+
+    width: 75%;
+    box-sizing: border-box;
+
+    background-color: white;
+    border-radius: 16px 16px 0 0;
+
+    padding: 8px 12px 0;
+    text-align: center;
+}
+
+/* CARD HEADING */
+
+.header_text {
+    font-size: 1.2rem;
+    font-weight: 700;
+    font-family: 'Abhaya Libre', serif;
+    color: #800000;
+    margin: 4px 0 8px;
+}
+
+/* CARD DESCRIPTION */
+
+.text {
+    font-size: 0.85rem;
+    color: black;
+    line-height: 1.3;
+    width: 100%;
+    font-family: 'Abhaya Libre', serif;
+}
+
+/* BUTTON */
+
+.collection-card button {
+    background: #520000;
+    color: white;
+    border: none;
+
+    padding: 10px 25px;
+    font-size: 0.85rem;
+
+    cursor: pointer;
+    margin-top: 12px;
+    margin-bottom: 0;
+
+    font-family: 'Abhaya Libre', serif;
+    font-weight: 700;
+}
+
+
+@media(min-width:1281px) and (max-width:1920px){
+    
+
+/* MAIN SECTION */
+
+.collections {
+    width: 100%;
+    padding: 30px 3%;
+    box-sizing: border-box;
+    background-color: #fff;
+}
+
+/* HEADER */
+
+.collection_header {
+    text-align: left;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #800000;
+    font-family: 'Abhaya Libre', serif;
+    margin-bottom: 30px;
+}
+
+.ulines {
+    display: flex;
+    margin-top: 1vw;
+    gap: 8px;
+}
+
+.uline1 {
+    height: 0.16vw;
+    width: 12.6vw;
+    background-color: #65000d;
+}
+
+.uline2 {
+    height: 0.16vw;
+    width: 4.4vw;
+    background-color: #65000d;
+}
+
+/* COLLECTION BOX */
+
+.collection-box {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2vw;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+/* COLLECTION CARD */
+
+.collection-card {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 0.92 / 1;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+/* IMAGE */
+
+.collection-card img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* CONTENT INSIDE IMAGE */
+
+.card_content {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+
+    width: 75%;
+    box-sizing: border-box;
+
+    background-color: white;
+    border-radius: 16px 16px 0 0;
+
+    padding: 8px 12px 0;
+    text-align: center;
+}
+
+/* CARD HEADING */
+
+.header_text {
+    font-size: 1.2rem;
+    font-weight: 700;
+    font-family: 'Abhaya Libre', serif;
+    color: #800000;
+    margin: 4px 0 8px;
+}
+
+/* CARD DESCRIPTION */
+
+.text {
+    font-size: 0.74rem;
+    color: black;
+    line-height: 1.3;
+    width: 100%;
+    font-family: 'Abhaya Libre', serif;
+}
+
+/* BUTTON */
+
+.collection-card button {
+    background: #520000;
+    color: white;
+    border: none;
+
+    padding: 0.9vw 1.6vw;
+    font-size: 0.8rem;
+
+    cursor: pointer;
+    margin-top: 1vw;
+    margin-bottom: 0;
+
+    font-family: 'Abhaya Libre', serif;
+    font-weight: 700;
+}
+
+}
+
+
+/* desktop viw */
+
+@media (min-width: 1025px) and (max-width: 1080px){
+    
+
+/* MAIN SECTION */
+
+.collections {
+    width: 100%;
+    padding: 30px 3%;
+    box-sizing: border-box;
+    background-color: #fff;
+}
+
+/* HEADER */
+
+.collection_header {
+    text-align: left;
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #800000;
+    font-family: 'Abhaya Libre', serif;
+    margin-bottom: 30px;
+}
+
+.ulines {
+    display: flex;
+    margin-top: 1vw;
+    gap: 8px;
+}
+
+.uline1 {
+    height: 0.16vw;
+    width: 12.8vw;
+    background-color: #65000d;
+}
+
+.uline2 {
+    height: 0.16vw;
+    width: 4.4vw;
+    background-color: #65000d;
+}
+
+/* COLLECTION BOX */
+
+.collection-box {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2vw;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+/* COLLECTION CARD */
+
+.collection-card {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 0.92 / 1;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+/* IMAGE */
+
+.collection-card img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* CONTENT INSIDE IMAGE */
+
+.card_content {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+
+    width: 75%;
+    box-sizing: border-box;
+
+    background-color: white;
+    border-radius: 16px 16px 0 0;
+
+    padding: 8px 12px 0;
+    text-align: center;
+}
+
+/* CARD HEADING */
+
+.header_text {
+    font-size: 1.1rem;
+    font-weight: 700;
+    font-family: 'Abhaya Libre', serif;
+    color: #800000;
+    margin: 4px 0 8px;
+}
+
+/* CARD DESCRIPTION */
+
+.text {
+    font-size: 0.68rem;
+    color: black;
+    line-height: 1.3;
+    width: 100%;
+    font-family: 'Abhaya Libre', serif;
+}
+
+/* BUTTON */
+
+.collection-card button {
+    background: #520000;
+    color: white;
+    border: none;
+
+    padding: 0.9vw 1.68vw;
+    font-size: 0.7rem;
+
+    cursor: pointer;
+    margin-top: 12px;
+    margin-bottom: 0;
+
+    font-family: 'Abhaya Libre', serif;
+    font-weight: 700;
+}
+
+}
+
+
+
+
+/* Tab view */
+@media (min-width: 768px) and (max-width:1024px) {
+    
+
+/* MAIN SECTION */
+
+.collections {
+    width: 100%;
+    padding: 30px 3%;
+    box-sizing: border-box;
+    background-color: #fff;
+}
+
+/* HEADER */
+
+.collection_header {
+    text-align: left;
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #800000;
+    font-family: 'Abhaya Libre', serif;
+    margin-bottom: 30px;
+}
+
+.ulines {
+    display: flex;
+    margin-top: 5px;
+    gap: 8px;
+}
+
+.uline1 {
+    height: 0.25vw;
+    width:12vw;
+    background-color: #65000d;
+}
+
+.uline2 {
+    height: 0.25vw;
+    width: 4vw;
+    background-color: #65000d;
+}
+
+/* COLLECTION BOX */
+
+.collection-box {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2vw;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+/* COLLECTION CARD */
+
+.collection-card {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 0.92 / 1;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+/* IMAGE */
+
+.collection-card img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* CONTENT INSIDE IMAGE */
+
+.card_content {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+
+    width: 26vw;
+    box-sizing: border-box;
+
+    background-color: white;
+    border-radius: 16px 16px 0 0;
+
+    padding: 0.4vw 0.6vw 0px 0.6vw;
+    text-align: center;
+}
+
+/* CARD HEADING */
+
+.header_text {
+    font-size: 1rem;
+    font-weight: 700;
+    font-family: 'Abhaya Libre', serif;
+    color: #800000;
+    margin: 0.6vw 0 0.8vw;
+}
+
+/* CARD DESCRIPTION */
+
+.text {
+    font-size: 0.685rem;
+    color: black;
+    line-height: 1.3;
+    width: 100%;
+    font-family: 'Abhaya Libre', serif;
+}
+
+/* BUTTON */
+
+.collection-card button {
+    background: #520000;
+    color: white;
+    border: none;
+
+        padding: 8px 16px;
+        font-size: 0.7rem;
+
+    cursor: pointer;
+    margin-top: 0.8vw;
+    margin-bottom: 0;
+
+    font-family: 'Abhaya Libre', serif;
+    font-weight: 700;
+}
+
+}
+
+
+
+/* mobile view */
+@media (min-width: 320px) and (max-width:767px){
+    
+
+/* MAIN SECTION */
+
+.collections {
+    width: 100%;
+    padding: 6vw 8vw;
+    box-sizing: border-box;
+    background-color: #fff;
+}
+
+/* HEADER */
+
+.collection_header {
+    text-align: left;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #800000;
+    font-family: 'Abhaya Libre', serif;
+    margin-bottom: 1vw;
+}
+
+.ulines {
+    display: flex;
+    margin-top: 6px;
+    gap: 2vw;
+}
+
+.uline1 {
+        height: 0.6vw;
+        width: 34vw;
+    background-color: #65000d;
+}
+
+.uline2 {
+    height: 0.6vw;
+    width: 12vw;
+    background-color: #65000d;
+}
+
+/* COLLECTION BOX */
+
+.collection-box {
+    display: grid;
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+    gap: 10vw;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+/* COLLECTION CARD */
+
+.collection-card {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 0.92 / 1;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+/* IMAGE */
+
+.collection-card img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* CONTENT INSIDE IMAGE */
+
+.card_content {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+
+    width: 85%;
+    box-sizing: border-box;
+
+    background-color: white;
+    border-radius: 16px 16px 0 0;
+
+    padding: 8px 12px 0;
+    text-align: center;
+}
+
+/* CARD HEADING */
+
+.header_text {
+    font-size: 1rem;
+    font-weight: 700;
+    font-family: 'Abhaya Libre', serif;
+    color: #800000;
+    margin: 4px 0 8px;
+}
+
+/* CARD DESCRIPTION */
+
+.text {
+    font-size: 0.7rem;
+    color: black;
+    line-height: 1.3;
+    width: 100%;
+    font-family: 'Abhaya Libre', serif;
+}
+
+/* BUTTON */
+
+.collection-card button {
+    background: #520000;
+    color: white;
+    border: none;
+
+    padding: 8px 16px;
+    font-size: 0.7rem;
+
+    cursor: pointer;
+    margin-top: 10px;
+    margin-bottom: 0;
+
+    font-family: 'Abhaya Libre', serif;
+    font-weight: 700;
+}
+
+}
+
+/* Tablet */
+/* @media (max-width: 768px) {
+    .collection-box {
+        grid-template-columns: repeat(2, 1fr);
+    }
+} */
+
+/* Mobile */
+/* @media (max-width: 480px) {
+    .collection-box {
+        grid-template-columns: 1fr;
+    }
+
+    .collections h2 {
+        font-size: 23px;
+    }
+
+    .collection-card img {
+        height: 250px;
+    }
+} */

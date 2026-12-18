@@ -1,0 +1,588 @@
+/* .footer_sec1{
+    margin: 2vw;
+} */
+.news_container{
+    padding: 4vw 2vw;
+    display: flex;
+    justify-content: space-between;
+    background-color: #ffffff;
+}
+
+.mail_content{
+    display: flex;
+    align-items: center;
+    gap: 1vw;
+}
+
+.mail_logo{
+    height: 4.2vw;
+    width: 4.2vw;
+}
+
+.mail_details{
+        width: 31vw;
+        line-height: 4vw;
+        text-align: left;
+}
+
+.mail_details_header{
+    font-size: 1.3rem;
+    color: #400000;
+    font-weight: 650;
+}
+
+.mail_details_text{
+    font-size: 0.7rem;
+    color: black;
+    line-height: 1.3vw;
+    font-weight: 700;
+}
+
+.new_letter_container{
+    display: flex;
+    gap: 2vw;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.subscribe_form{
+    display: flex;
+    align-items: center;
+
+    width: 38vw;
+    height: 3.8vw;
+    flex-shrink: 0;
+
+    background: #400000;
+    border-radius: 50px;
+    /* overflow: hidden; */
+}
+
+.input_tag{
+        flex: 1;
+    min-width: 0;
+    height: 100%;
+    border: none;
+    /* outline: none; */
+    background: transparent;
+    padding: 0 2vw;
+    color: white;
+    font-size: 0.8rem;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    text-align: left;
+    font-weight: 550;
+}
+
+.Subscribe_btn{
+    width: 13vw;
+    height:  3.8vw;
+    flex-shrink: 0;
+
+    border: none;
+    border-radius: 50px;
+
+    background: #ffffff;
+    color: #400000;
+
+    font-size: 0.8rem;
+    font-weight: bold;
+    cursor: pointer;
+
+    box-shadow: 2px 4px 5px rgba(0, 0, 0, 0.25);
+}
+
+.footer_logos_container{
+    display: flex;
+    gap: 1vw;
+    align-items: center;
+}
+
+.footer_logo_fb_container{
+    height: 2.8vw;
+    width: 2.8vw;
+    background-color: #400000;
+    border-radius: 50%;
+            align-content: center;
+
+    
+}
+
+.footer_logos{
+    height: 1.2vw;
+    width: 1.6vw;
+}
+
+
+
+@media(min-width:1281px) and (max-width:1920px){
+    .news_container{
+    padding: 4vw 2vw;
+    display: flex;
+    justify-content: space-between;
+    background-color: #ffffff;
+}
+
+.mail_content{
+    display: flex;
+    align-items: center;
+    gap: 1vw;
+}
+
+.mail_logo{
+    height: 4.2vw;
+    width: 4.2vw;
+}
+
+.mail_details{
+        width: 31vw;
+        line-height: 4vw;
+        text-align: left;
+}
+
+.mail_details_header{
+    font-size: 1.3rem;
+    color: #400000;
+    font-weight: 650;
+}
+
+.mail_details_text{
+    font-size: 0.7rem;
+    color: black;
+    line-height: 1.3vw;
+    font-weight: 700;
+}
+
+.new_letter_container{
+    display: flex;
+    gap: 2vw;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.subscribe_form{
+    display: flex;
+    align-items: center;
+
+    width: 38vw;
+    height: 3.8vw;
+    flex-shrink: 0;
+
+    background: #400000;
+    border-radius: 50px;
+    /* overflow: hidden; */
+}
+
+.input_tag{
+        flex: 1;
+    min-width: 0;
+    height: 100%;
+    border: none;
+    /* outline: none; */
+    background: transparent;
+    padding: 0 2vw;
+    color: white;
+    font-size: 0.8rem;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    text-align: left;
+    font-weight: 550;
+}
+
+.Subscribe_btn{
+    width: 13vw;
+    height:  3.8vw;
+    flex-shrink: 0;
+
+    border: none;
+    border-radius: 50px;
+
+    background: #ffffff;
+    color: #400000;
+
+    font-size: 0.8rem;
+    font-weight: bold;
+    cursor: pointer;
+
+    box-shadow: 2px 4px 5px rgba(0, 0, 0, 0.25);
+}
+
+.footer_logos_container{
+    display: flex;
+    gap: 1vw;
+    align-items: center;
+}
+
+.footer_logo_fb_container{
+    height: 2.8vw;
+    width: 2.8vw;
+    background-color: #400000;
+    border-radius: 50%;
+            align-content: center;
+
+    
+}
+
+.footer_logos{
+    height: 1.2vw;
+    width: 1.6vw;
+}
+
+
+}
+
+
+
+/* Desktop view */
+
+@media (min-width: 1025px) and (max-width: 1080px){
+    .news_container{
+    padding: 4vw 2vw;
+    display: flex;
+    justify-content: space-between;
+    background-color: #ffffff;
+}
+
+.mail_content{
+    display: flex;
+    align-items: center;
+    gap: 1vw;
+}
+
+.mail_logo{
+    height: 4.1vw;
+    width: 4.1vw;
+}
+
+.mail_details{
+        width: 31vw;
+        line-height: 4vw;
+        text-align: left;
+}
+
+.mail_details_header{
+    font-size: 1.09rem;
+    color: #400000;
+    font-weight: 650;
+}
+
+.mail_details_text{
+    font-size: 0.68rem;
+    color: black;
+    line-height: 1.5vw;
+    font-weight: 700;
+}
+
+.new_letter_container{
+    display: flex;
+    gap: 2vw;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.subscribe_form{
+    display: flex;
+    align-items: center;
+
+    width: 38vw;
+    height: 3.8vw;
+    flex-shrink: 0;
+
+    background: #400000;
+    border-radius: 50px;
+    /* overflow: hidden; */
+}
+
+.input_tag{
+        flex: 1;
+    min-width: 0;
+    height: 100%;
+    border: none;
+    /* outline: none; */
+    background: transparent;
+    padding: 0 2vw;
+    color: white;
+    font-size: 0.68rem;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    text-align: left;
+    font-weight: 550;
+}
+
+.Subscribe_btn{
+    width: 13vw;
+    height:  3.8vw;
+    flex-shrink: 0;
+
+    border: none;
+    border-radius: 50px;
+
+    background: #ffffff;
+    color: #400000;
+
+    font-size: 0.8rem;
+    font-weight: bold;
+    cursor: pointer;
+
+    box-shadow: 2px 4px 5px rgba(0, 0, 0, 0.25);
+}
+
+.footer_logos_container{
+    display: flex;
+    gap: 1vw;
+    align-items: center;
+}
+
+.footer_logo_fb_container{
+    height: 2.8vw;
+    width: 2.8vw;
+    background-color: #400000;
+    border-radius: 50%;
+             align-content: center;
+
+    
+}
+
+.footer_logos{
+    height: 1.2vw;
+    width: 1.6vw;
+}
+
+
+}
+
+
+
+/* Teb view */
+
+@media (min-width: 768px) and (max-width:1024px) {
+    .news_container{
+    padding: 4vw 2vw;
+    display: flex;
+    justify-content: space-between;
+    background-color: #ffffff;
+}
+
+.mail_content{
+    display: flex;
+    align-items: center;
+    gap: 1vw;
+}
+
+.mail_logo{
+    height: 4vw;
+    width: 4vw;
+}
+
+.mail_details{
+        width: 31vw;
+        line-height: 4vw;
+        text-align: left;
+}
+
+.mail_details_header{
+    font-size: 0.9rem;
+    color: #400000;
+    font-weight: 650;
+}
+
+.mail_details_text{
+    font-size: 0.62rem;
+    color: black;
+    line-height: 1.8vw;
+    font-weight: 700;
+}
+
+.new_letter_container{
+    display: flex;
+    gap: 2vw;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.subscribe_form{
+    display: flex;
+    align-items: center;
+
+    width: 38vw;
+    height: 3.8vw;
+    flex-shrink: 0;
+
+    background: #400000;
+    border-radius: 50px;
+    /* overflow: hidden; */
+}
+
+.input_tag{
+        flex: 1;
+    min-width: 0;
+    height: 100%;
+    border: none;
+    /* outline: none; */
+    background: transparent;
+    padding: 0 2vw;
+    color: white;
+    font-size: 0.68rem;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    text-align: left;
+    font-weight: 550;
+}
+
+.Subscribe_btn{
+    width: 13vw;
+    height:  3.8vw;
+    flex-shrink: 0;
+
+    border: none;
+    border-radius: 50px;
+
+    background: #ffffff;
+    color: #400000;
+
+    font-size: 0.68rem;
+    font-weight: bold;
+    cursor: pointer;
+
+    box-shadow: 2px 4px 5px rgba(0, 0, 0, 0.25);
+}
+
+.footer_logos_container{
+    display: flex;
+    gap: 1vw;
+    align-items: center;
+}
+
+.footer_logo_fb_container{
+    height: 2.8vw;
+    width: 2.8vw;
+    background-color: #400000;
+    border-radius: 50%;
+    align-content: center;
+
+    
+}
+
+.footer_logos{
+    height: 1.4vw;
+    width: 1.8vw;
+}
+
+
+}
+
+
+
+/* mobile view */
+
+@media (min-width: 320px) and (max-width:767px){
+    .news_container{
+    padding: 8vw 5vw;
+    display: grid;
+    gap: 6vw;
+    justify-content: space-between;
+    background-color: #ffffff;
+}
+
+.mail_content{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 2vw;
+}
+
+.mail_logo{
+    height: 8vw;
+    width: 7vw;
+}
+
+.mail_details{
+        width: auto;
+        line-height: 4vw;
+        text-align: left;
+}
+
+.mail_details_header{
+    font-size: 0.8rem;
+    color: #400000;
+    font-weight: 650;
+
+}
+
+.mail_details_text{
+    font-size: 0.5rem;
+    color: black;
+    line-height: 3vw;
+    font-weight: 700;
+    margin-top: 2vw;
+}
+
+.new_letter_container{
+    display: flex;
+    gap: 2vw;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.subscribe_form{
+    display: flex;
+    align-items: center;
+
+        width: 60vw;
+        height: 8vw;
+    flex-shrink: 0;
+
+    background: #400000;
+    border-radius: 50px;
+    /* overflow: hidden; */
+}
+
+.input_tag{
+        flex: 1;
+    min-width: 0;
+    height: 100%;
+    border: none;
+    /* outline: none; */
+    background: transparent;
+    padding: 0 2vw;
+    color: white;
+    font-size: 0.6rem;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    text-align: left;
+    font-weight: 550;
+}
+
+.Subscribe_btn{
+            width: 20vw;
+        height: 8vw;
+    flex-shrink: 0;
+
+    border: none;
+    border-radius: 50px;
+
+    background: #ffffff;
+    color: #400000;
+
+    font-size: 0.6rem;
+    font-weight: bold;
+    cursor: pointer;
+
+    box-shadow: 2px 4px 5px rgba(0, 0, 0, 0.25);
+}
+
+.footer_logos_container{
+    display: flex;
+    gap: 2vw;
+    align-items: center;
+}
+
+.footer_logo_fb_container{
+            height: 6vw;
+        width: 6vw;
+    background-color: #400000;
+    border-radius: 50%;
+            align-content: center;
+    
+}
+
+.footer_logos{
+    height: 5vw;
+    width: 3vw;
+}
+}
