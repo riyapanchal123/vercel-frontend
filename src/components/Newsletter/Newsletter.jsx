@@ -26,7 +26,7 @@ function Newsletter() {
 
                     <div className="footer_logos_container">
                         <div className="footer_logo_fb_container">
-                            <img className="footer_logos" src="/images/icons/footer_Social_Media.svg" alt="" />
+                            <img className="footer_logos" src="/images/icons/footer_social_media.svg" alt="" />
                         </div>
                         <img className="footer_logos" src="/images/icons/footer_twitter.svg" alt="" />
                         <img className="footer_logos" src="/images/icons/footer_pinterest.svg" alt="" />

@@ -6,7 +6,7 @@ function Footer() {
         <section className="footer_sec2">
         <div className="footer_container">
             <div className="footer_vibrant">
-                <img className="footer_vibrant_logo" src="public\images\icons\vibrant_white_logo.svg" alt="" />
+                <img className="footer_vibrant_logo" src="\images\icons\vibrant_white_logo.svg" alt="" />
                 <div className="footer_vibrant_details">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.  </div>
 
             </div>
