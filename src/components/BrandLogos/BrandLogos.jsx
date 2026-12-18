@@ -17,7 +17,7 @@ function BrandLogos() {
             </div>
 
             <div class="brand-logo logo-three">
-                <img src="public/images/icons/brand_logo3.svg" alt="Logo 3"/>Logoipsum
+                <img src="/images/icons/brand_logo3.svg" alt="Logo 3"/>Logoipsum
             </div>
 
             <div class="brand-logo logo-four">
